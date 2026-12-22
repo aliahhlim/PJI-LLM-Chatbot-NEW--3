@@ -1,0 +1,25 @@
+import streamlit as st
+
+st.markdown('<div class="page-title">About</div>', unsafe_allow_html=True)
+
+st.markdown(
+    """
+The **PJI Smart Digital Assistant** is an AI-powered chatbot for the **Research and Industry Linkages Unit (PJI)**,
+UiTM Kuala Terengganu. It gives staff, students, alumni and industry partners quick answers about:
+
+- **Industry & community**: collaboration, MoU, programmes and engagement
+- **Research management**: grants, funding opportunities, policies and procedures
+- **Publication**: guidelines and support for journal, proceeding and other publications
+- **Alumni**: services, programmes and networking
+"""
+)
+
+with st.container(border=True):
+    st.markdown("**How it works**")
+    st.write("Your question is sent to a large language model (Google Gemini) together with the documents "
+             "in the Knowledge Sources page, so answers are grounded in PJI information where available.")
+
+with st.container(border=True):
+    st.markdown("**Please note**")
+    st.write("The assistant can make mistakes. Always verify important information, such as deadlines "
+             "and requirements, with PJI directly.")

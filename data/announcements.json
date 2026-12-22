@@ -1,0 +1,14 @@
+[
+  {"title": "Research Grant Application", 
+  "date": "2025-01-15", 
+  "tag": "Research",
+  "body": "Placeholder text. Replace this entry with a real announcement from PJI."},
+  {"title": "Sample announcement: industry engagement session", 
+  "date": "2025-01-10", 
+  "tag": "Industry",
+  "body": "Placeholder text. Edit data/announcements.json to add, change or remove announcements."},
+  {"title": "Sample announcement: alumni networking event", 
+  "date": "2025-01-05", 
+  "tag": "Alumni",
+  "body": "Placeholder text. Tags used here: Research, Publication, Industry, Alumni."}
+]
