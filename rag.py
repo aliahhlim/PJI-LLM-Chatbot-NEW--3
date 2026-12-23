@@ -170,7 +170,7 @@ import services
 EMBED_MODEL = "gemini-embedding-001"
 EMBED_DIM = 768            # smaller vectors = smaller index, quality stays high
 TOP_K = 5                  # chunks sent to the LLM per question
-MIN_SCORE = 0.35           # cosine similarity below this is treated as "not relevant"
+MIN_SCORE = 0.60           # cosine similarity below this is treated as "not relevant"
 MAX_CHUNK_CHARS = 1400
 EMBED_BATCH = 20           # texts per API call while building the index
 EMBED_PAUSE = 15           # seconds between batches -> ~80 texts/min (free tier limit is 100/min)
