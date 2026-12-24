@@ -1,63 +1,3 @@
-# import mysql.connector
-# import os
-# from dotenv import load_dotenv
-
-# load_dotenv()
-
-
-# def get_connection():
-#     return mysql.connector.connect(
-#         host=os.getenv("DB_HOST", "localhost"),
-#         port=int(os.getenv("DB_PORT", "3306")),
-#         user=os.getenv("DB_USER"),
-#         password=os.getenv("DB_PASSWORD"),
-#         database=os.getenv("DB_NAME")
-#     )
-
-
-# def fetch_all(query, params=()):
-#     conn = get_connection()
-#     cursor = conn.cursor(dictionary=True)
-
-#     try:
-#         cursor.execute(query, params)
-#         return cursor.fetchall()
-
-#     finally:
-#         cursor.close()
-#         conn.close()
-
-
-# def fetch_one(query, params=()):
-#     conn = get_connection()
-#     cursor = conn.cursor(dictionary=True)
-
-#     try:
-#         cursor.execute(query, params)
-#         return cursor.fetchone()
-
-#     finally:
-#         cursor.close()
-#         conn.close()
-
-
-# def execute_query(query, params=()):
-#     conn = get_connection()
-#     cursor = conn.cursor()
-
-#     try:
-#         cursor.execute(query, params)
-#         conn.commit()
-#         return cursor.lastrowid
-
-#     except Exception:
-#         conn.rollback()
-#         raise
-
-#     finally:
-#         cursor.close()
-#         conn.close()
-
 """MySQL database layer (PyMySQL). No Streamlit code here.
 
 The tables are created by importing schema.sql in phpMyAdmin. Connection settings come from .env:
@@ -207,6 +147,22 @@ def user_stats(user_id: int) -> dict:
         (SELECT COUNT(*) FROM conversations WHERE user_id = %s) AS chats,
         (SELECT COUNT(*) FROM messages m JOIN conversations c ON c.id = m.conversation_id
           WHERE c.user_id = %s AND m.role = 'user') AS questions""", (user_id, user_id))
+
+
+# ---------------------------------------------------------------- sessions
+def create_session(user_id: int, token_hash: str, expires_at: datetime) -> None:
+    _exec("DELETE FROM sessions WHERE expires_at < %s", (now(),))          # tidy up expired ones
+    _exec("INSERT INTO sessions (user_id, token_hash, expires_at, created_at) VALUES (%s, %s, %s, %s)",
+          (user_id, token_hash, expires_at, now()))
+
+
+def get_session_user(token_hash: str) -> dict | None:
+    return _one("SELECT u.* FROM sessions s JOIN users u ON u.id = s.user_id "
+                "WHERE s.token_hash = %s AND s.expires_at > %s", (token_hash, now()))
+
+
+def delete_session(token_hash: str) -> None:
+    _exec("DELETE FROM sessions WHERE token_hash = %s", (token_hash,))
 
 
 # ----------------------------------------------------------- conversations
