@@ -10,3 +10,6 @@ data/feedback.csv
 data/rag_index.npz
 
 data/chroma/
+
+.streamlit.save
+*.save
