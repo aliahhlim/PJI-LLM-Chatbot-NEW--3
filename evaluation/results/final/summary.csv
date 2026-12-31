@@ -1,0 +1,2 @@
+model,model_id,questions,accuracy_strict_%,accuracy_lenient_%,precision_strict,recall_strict,f1_strict,precision_lenient,recall_lenient,f1_lenient,TP,FP,FN,hallucination_rate_unanswerable_%,answers_flagged_hallucination,answered_by_model,avg_response_s,median_response_s,avg_generation_s,avg_output_tokens
+gemini,gemini:gemini-3.1-flash-lite,52,94.2,100.0,0.927,1.0,0.962,1.0,1.0,1.0,38,3,0,0.0,0,51,5.14,1.74,4.54,99

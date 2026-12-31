@@ -1,0 +1,4 @@
+[
+  {"name": "gemini", "provider": "gemini", "model": ""},
+  {"name": "llama", "provider": "openai_compat", "base_url": "https://api.groq.com/openai/v1", "api_key_env": "LLAMA_API_KEY", "model": "PUT_MODEL_NAME_HERE"}
+]

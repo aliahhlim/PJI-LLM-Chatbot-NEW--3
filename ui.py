@@ -117,7 +117,7 @@ def render_topbar(user_name: str) -> None:
 
 def render_footer() -> None:
     st.markdown(
-        '<div class="footer">© 2025 Research &amp; Industry Linkages Unit (PJI) | '
+        '<div class="footer">© 2026 Research &amp; Industry Linkages Unit (PJI) | '
         'UiTM Kuala Terengganu</div>',
         unsafe_allow_html=True,
     )

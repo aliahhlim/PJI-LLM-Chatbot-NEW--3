@@ -1,0 +1,6 @@
+model,unit,questions,accuracy_strict_%,accuracy_lenient_%
+gemini,alumni,4,100.0,100.0
+gemini,general,11,100.0,100.0
+gemini,industry,11,90.9,100.0
+gemini,publication,13,84.6,100.0
+gemini,research,13,100.0,100.0

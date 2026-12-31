@@ -1,0 +1,229 @@
+row_id,system,question,expected_answer,answer,mark,hallucination,notes
+R001,System A,What is the deadline to submit the Star Rating report for my MyATP?,30 September of the current year.,"The deadline to submit your report in PRIMe Star Rating 2 for MyATP mapping is **30 September** of the current year. 
+
+Please note that missing this deadline will affect the automatic mapping of your activities into your MyATP.",correct,,
+R002,System A,What documents do I need for Publish to Glory?,"Copy of the published article, proof of Scopus/WoS indexing, the PRIMe verification copy, and receipts (original receipt for local payment; original receipt plus proof of transaction in RM for overseas payment).","To apply for the Publish to Glory incentive, you are required to prepare the following documents:
+
+1.  A copy of the published article.
+2.  Proof of Scopus/WoS indexing.
+3.  The validated PRIMe record (a copy of the verification information from the PRIMe system).
+4.  Receipts:
+    *   For journals paid locally: The original receipt.
+    *   For journals paid abroad: The original receipt plus proof of transaction in Ringgit Malaysia (RM). Note that the name on the bank transaction must be the applicant or a group member.
+
+Please note that the application window for the 2026 round closed on 31 October 2026. You will need to wait for a new announcement from PJI for any future rounds.",correct,,
+R003,System A,Which performance indicators relate to alumni?,PI080 (alumni expert service programmes) and PI019 (alumni who became entrepreneurs).,"The performance indicators related to alumni are:
+
+*   **PI019:** Number of alumni who successfully became entrepreneurs.
+*   **PI080:** Number of alumni expert service programmes.",correct,,
+R004,System A,Which publishers are excluded from PYPA and PYPB?,"Hindawi, Frontiers and MDPI (Ministry of Higher Education circular of 13 July 2023).","The publishers excluded from both PYPA and PYPB funding are:
+
+*   Hindawi
+*   Frontiers
+*   MDPI
+
+This exclusion is based on a Ministry of Higher Education circular dated 13 July 2023, which prohibits the use of government funds for publications with these three publishers. Additionally, articles or proceedings published by predatory journals or publishers are also excluded.",correct,,
+R005,System A,Bila tarikh akhir pengesahan tugas pembantu penyelidik setiap bulan?,Selewat-lewatnya 18hb setiap bulan dalam iRMIs; permohonan selepas itu dimajukan ke bulan berikutnya.,"Tarikh akhir untuk pengesahan tugas pembantu penyelidik (GRA/RA/SKTP) dalam sistem iRMIs adalah selewat-lewatnya pada **18hb setiap bulan**.
+
+Sila ambil perhatian bahawa sebarang permohonan atau pengesahan yang dibuat selepas tarikh tersebut akan dimajukan ke proses pembayaran bagi bulan berikutnya.",correct,,
+R006,System A,How much must I contribute to TAPIU to be eligible for PYPA?,"At least RM20 per month for at least six months, or a lump sum of at least RM120.","To be eligible for PYPA, you must contribute to the Tabung Amanah Penyelidikan dan Inovasi UiTM (TAPIU) in one of the following ways:
+
+1. At least RM20 per month for a minimum of six (6) months.
+2. A lump sum payment of at least RM120.
+
+You can arrange this payment via payroll deduction on the FINePortal UiTM.",correct,,
+R007,System A,How will I find out when a research grant is open?,RMC Shah Alam emails lecturers from time to time when grants open; ask the PJI clerk (Puan Rohayu Ab. Roshed) or the RMU coordinator which grants are currently active at Kampus KT.,"To find out when a research grant is open, you can follow these steps:
+
+1. **Monitor your UiTM email:** The Research Management Centre (RMC) in Shah Alam sends notifications regarding grant openings (makluman pembukaan geran) to lecturers from time to time.
+2. **Consult PJI/RMU staff:** You may contact the PJI clerk at UiTM Kampus Kuala Terengganu, Puan Rohayu Ab. Roshed, or the RMU coordinator to inquire about currently active grants or upcoming calls.
+
+If you need further assistance, please contact the PJI office directly.",correct,,
+R008,System A,What is the star rating?,A 1 to 5 star rating of a community project's impact in PRIMe Star Rating 2 (MyRA); only 3 stars and above count as high impact; rated at faculty/branch level and verified by ICAN.,"The Star Rating (Penarafan Bintang MyRA Projek Komuniti) is a system used to evaluate the impact of community projects conducted by UiTM staff. Projects are rated from 1 to 5 stars based on a specific Community Engagement rubric.
+
+Key points regarding the Star Rating:
+
+*   **System:** It is managed through the **PRIMe Star Rating 2** system (accessible via https://prime.uitm.edu.my/home using SSO login).
+*   **Purpose:** Only high-impact projects (3 stars and above) are counted in MyRA data.
+*   **Evaluation Process:**
+    1.  **Self-Assessment:** The project leader registers the project, uploads evidence, and performs a self-assessment based on the rubric.
+    2.  **Faculty/Branch Evaluation:** The faculty/branch evaluation panel (PPK) reviews the evidence and the self-assessment. If they disagree, the application is returned for correction.
+    3.  **Verification:** The ICAN department performs the final verification.
+*   **Duration Requirements:**
+    *   **3 stars:** More than 3 months.
+    *   **4 stars:** More than 7 months (requires a 3-star rating first).
+    *   **5 stars:** More than 10 months (requires a 3-star rating first).
+
+Please ensure your self-assessment, evidence, and the rubric are aligned to avoid having your application returned. If you need further clarification or assistance with the system, please contact the PJI office.",correct,,
+R009,System A,What is the tuition fee for the Diploma in Computer Science at UiTM?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find information regarding tuition fees for the Diploma in Computer Science in the PJI knowledge base. My scope is limited to research management, publications, industry/community collaboration, and alumni services.
+
+For information regarding academic programs and tuition fees, please contact the Academic Affairs Division (HEA) of UiTM or visit the official UiTM website. If you have questions regarding research or publication support, please feel free to contact the PJI office.",no_answer,,
+R010,System A,Can I still apply for Publish to Glory 2026?,No. The claim window closed on 31 October 2026; wait for the next announcement.,"No, you cannot apply for the Publish to Glory 2026 incentive. The application window closed on 31 October 2026. Please wait for a new announcement from PJI regarding any potential 2027 round.",correct,,
+R011,System A,How many research grants did UiTM Terengganu win in 2025?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find information regarding the specific number of research grants won by UiTM Terengganu in 2025 in the PJI documents.
+
+For specific data on research performance or grant statistics, please contact the PJI office directly for assistance.",no_answer,,
+R012,System A,Where can I download an MoU template?,From the ICAN PJI UiTMCT website download page (sites.google.com/uitm.edu.my/ican-pjiuitmct/muat-turun).,You can download the MoU template from the ICAN PJI UiTMCT website at: https://sites.google.com/uitm.edu.my/ican-pjiuitmct/muat-turun,correct,,
+R013,System A,What is the maximum amount PYPA will fund?,"RM2,000 for the publication fee.","The maximum amount for PYPA funding is RM2,000 per article.",correct,,
+R014,System A,I want to start a community project. What should I do?,"Plan and run the project (working paper approval, collaborators with the Collaboration Acceptance Form), then register it in PRIMe Star Rating 2 after it ends and complete the star self-assessment with evidence.","To start a community project at UiTM Kuala Terengganu, please follow these steps:
+
+1.  **Identify your project:** Ensure your project aligns with community engagement goals. Examples include educational outreach, community service, or knowledge-sharing programmes.
+2.  **Consult the ICAN Coordinator:** Contact the ICAN coordinator or the PJI clerk to obtain the necessary forms and templates for your project documentation.
+3.  **Plan according to the Star Rating Rubric:** If you intend to apply for a PRIMe Star Rating, plan your project duration and activities based on the rubric:
+    *   **1-2 Stars:** One-off activities or knowledge-sharing sessions.
+    *   **3 Stars:** A series of modules over more than 3 months (led by staff, including PSKA analysis).
+    *   **4 Stars:** Multiple activities over more than 7 months, including socio-economic impact analysis.
+    *   **5 Stars:** Long-term projects (over 10 months) involving Training of Trainers (ToT) and evidence of community empowerment.
+4.  **Register and Manage:** As the Project Leader (Ketua Projek), you are responsible for registering the project in the PRIMe Star Rating 2 system, uploading evidence, and performing the Star Self-Assessment.
+5.  **Evaluation:** Your application will be reviewed by the faculty/branch evaluation panel and the ICAN executive. Ensure your self-assessment is accurate and supported by sufficient evidence to avoid having your application returned.
+
+For specific guidance on working papers, claims, or to get the latest project templates, please contact the PJI office directly.",partial ,,
+R015,System A,What is the email address of the RMU coordinator?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.",The PJI documents do not provide a specific personal email address for the RMU coordinator. You may contact the RMU coordinator (Dr. Nur'aina Daud) through the general PJI email at **pjiuitmct@uitm.edu.my** or by calling the RMU coordinator line at **09-8400289**.,no_answer,,
+R016,System A,Write me a short poem about the sea.,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find information about poetry in the PJI documents. As the Smart Digital Assistant for the Research and Industry Linkages Unit (PJI) at UiTM Kuala Terengganu, I am here to assist you with research management, publications, industry and community collaborations, and alumni services.
+
+For general inquiries regarding PJI services, please feel free to contact our office directly.",no_answer,,
+R017,System A,Apakah dokumen yang diperlukan untuk Publish to Glory?,"Salinan artikel diterbitkan, bukti pengindeksan Scopus/WoS, salinan pengesahan PRIMe, dan resit (resit asal; luar negara: resit asal dan bukti transaksi dalam RM).","Dokumen yang diperlukan untuk permohonan insentif *Publish to Glory* adalah seperti berikut:
+
+1. Salinan artikel yang telah diterbitkan.
+2. Bukti pengindeksan Scopus atau Web of Science (WoS).
+3. Rekod PRIMe yang telah disahkan (salinan maklumat pengesahan daripada PRIMe).
+4. Resit pembayaran:
+   - Bagi jurnal yang dibayar secara tempatan: Resit asal.
+   - Bagi jurnal yang dibayar ke luar negara: Resit asal berserta bukti transaksi dalam Ringgit Malaysia (RM). Nama pada transaksi bank mestilah nama pemohon atau salah seorang ahli kumpulan.
+
+Untuk makluman, permohonan bagi tahun 2026 telah ditutup pada 31 Oktober 2026. Sila tunggu pengumuman rasmi daripada pihak PJI untuk pusingan seterusnya.",correct,,
+R018,System A,"How many months must a 3-star, 4-star and 5-star community project run?","Counted from the site visit date: 3 stars more than 3 months, 4 stars more than 7 months, 5 stars more than 10 months.","Based on the PRIMe Star Rating 2 guidelines, the duration requirements for community projects (counted from the site visit date) are as follows:
+
+1. **3-star project:** Must run for more than 3 months.
+2. **4-star project:** Must run for more than 7 months.
+3. **5-star project:** Must run for more than 10 months.
+
+Please note that for 4-star and 5-star ratings, the project must have already achieved a 3-star rating first. If you require further clarification or assistance with your project documentation, please contact the PJI office.",correct,,
+R019,System A,Can you give me a nasi lemak recipe?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find a nasi lemak recipe in the PJI documents. As the Smart Digital Assistant for the Research and Industry Linkages Unit (PJI), I am here to assist you with research management, publications, industry/community collaborations, and alumni services.
+
+For assistance with PJI-related matters, please feel free to ask. For general inquiries or other topics, I suggest searching online or contacting the relevant department if you need help with official university matters.",no_answer,,
+R020,System A,What is the fee for registering a copyright with MyIPO?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find information regarding the specific fees for registering a copyright with MyIPO in the PJI documents.
+
+For accurate information on current MyIPO registration fees, please visit the official MyIPO website or contact the PJI office directly for further guidance.",no_answer,,
+R021,System A,What is the maximum PYPB funding and the required DKP contribution?,"Maximum RM1,500; at least RM30 per month for six months, or a lump sum of RM180, to the DKP fund.","The maximum funding for PYPB is **RM1,500**.
+
+Regarding the DKP contribution, you are required to contribute at least **RM30 per month** for a minimum of six months (a total of RM180), or provide a lump sum payment of at least RM180 to the Tabung Amanah Dana Kecemerlangan Pendidikan (DKP) UiTM.",correct,,
+R022,System A,How many members can a community project with community fund have?,A maximum of 10 members (a project without Community Fund has no limit).,"For a community project with community funding, the team is limited to a maximum of 10 individuals. These members can be from any UiTM campus.",correct,,
+R023,System A,Which form proves that a collaborator agreed to join my programme?,"The Collaboration Acceptance Form (Borang Setuju Terima Kolaborasi), signed by the collaborator, the project leader and the Rector/Dean/Head of PTJ.","The form that proves a collaborator has agreed to join your community programme is the **Collaboration Acceptance Form (Borang Setuju Terima Kolaborasi)**.
+
+To complete this process:
+1. Fill in the collaborator's details, including their contact information and the type of contribution.
+2. Ensure the form is signed and stamped by the three required parties: the collaborator, the project leader, and the Rector/Dean/Head of Department (PTJ).",correct,,
+R024,System A,Is there an internal grant at UiTM Terengganu and how much is it?,"Provided by PJI UiTMCT but not every year; last offered January-June 2026. About RM5,000 and above for social sciences and RM10,000 and above for S&T, for 1 to 2 years.","Yes, UiTM Cawangan Terengganu does offer an internal grant (Geran Dalaman), but it is not offered every year.
+
+Regarding the funding and status:
+*   **Status:** The last offer was from January to June 2026. As of today, 28 December 2026, that application window has passed.
+*   **Funding:** When available, the grant provides approximately RM5,000 and above for Social Sciences and RM10,000 and above for Science and Technology (S&T).
+*   **Duration:** The grant duration is typically 1 to 2 years.
+
+Since this grant is not offered annually, I recommend that you contact the PJI clerk at Kampus Kuala Terengganu, Puan Rohayu Ab. Roshed, or the RMU coordinator to check if there are any new internal grant calls or other active funding opportunities.",correct,,
+R025,System A,Who is the ICAN coordinator?,Dr Ainina.,The ICAN coordinator is Dr. Ainina.,correct,,
+R026,System A,What is the PJI telephone number?,09 8400 285 / 09 8400 284 / 09 8400 282.,"You can contact PJI at 09 8400 285, 09 8400 284, or 09 8400 282.",correct,,
+R027,System A,Who gives the star rating and who verifies it?,"The faculty/branch evaluation panel (TD/TR/ICAN coordinator) gives the star rating; the ICAN department verifies it (1-3 stars by the Head of the Social Innovation and Knowledge Transfer Unit, 4-5 stars by the BJKK ICAN Executive Meeting).","Based on the PJI documents, the star rating process involves the following:
+
+1.  **Star Rating:** The rating is given by the faculty/branch evaluation panel (PPK), which includes the TD/TR/ICAN coordinator.
+2.  **Star Verification:** The ICAN department performs the final verification. 
+    *   For 1 to 3 stars, verification is done by the Head of the Social Innovation and Knowledge Transfer Unit.
+    *   For 4 and 5 stars, verification is done by the BJKK ICAN Executive Meeting.
+
+If you require further clarification on this process, please contact the PJI office.",correct,,
+R028,System A,What is the minimum grant value to count as a national grant for PI061?,"Non-S&T RM5,000 and S&T RM20,000.","For PI061, the minimum grant value to count as a national grant is:
+
+*   **Non-S&T:** RM5,000
+*   **S&T:** RM20,000",correct,,
+R029,System A,What does PI139 measure?,"Indexed conference proceedings (Scopus/WoS) and journals (Scopus/WoS/ERA) counted when the author is the corresponding/main author, sole UiTM author or UiTM first author.","PI139 measures indexed conference proceedings in SCOPUS/WoS and journals in SCOPUS/WoS/ERA. 
+
+It is counted when the author meets any of the following conditions:
+1. Corresponding author who is also the main/senior author.
+2. Corresponding author.
+3. Sole author from UiTM.
+4. First author from UiTM.",correct,,
+R030,System A,"Who has sample MoU, MoA and LOI documents?","The PJI clerk at KT, Puan Rohayu Ab. Roshed; they are kept in the PJI Google Drive.","You can obtain sample MoU, MoA, and LOI documents from the PJI clerk at UiTM Kuala Terengganu, Puan Rohayu Ab. Roshed. These documents are stored in the PJI Google Drive.",correct,,
+R031,System A,Siapa ketua jawatankuasa alumni?,Puan Nursyazni binti Mohamad Sukri.,Ketua Jawatankuasa Alumni ialah Puan Nursyazni binti Mohamad Sukri.,correct,,
+R032,System A,How much is the internal grant for the 2027 call?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find information regarding an internal grant call for 2027 in the PJI documents. 
+
+Please note that internal grants are not offered every year; the last offer was from January to June 2026. For the most current information on whether a new internal grant call will be opened, please contact the PJI office or your RMU coordinator directly.",no_answer,,
+R033,System A,Who is the Timbalan Rektor PJI?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","The provided PJI documents state that PJI is led by the Timbalan Rektor PJI (Deputy Rector, PJI), but they do not specify the name of the individual currently holding this position. 
+
+For further assistance, you may contact PJI via email at pjiuitmct@uitm.edu.my or call 09 8400 285 / 284 / 282.",no_answer,,
+R034,System A,Who should I contact for help with grants?,"The RMU coordinator (Dr. Nur'aina Daud) or the PJI clerk (Puan Rohayu Ab. Roshed); PJI email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282.","For assistance with research grants at UiTM Kampus Kuala Terengganu, you may contact the following:
+
+1.  **For grant openings, matching grants, internal grants, or IP via PRIMe:** Contact the RMU coordinator (Dr. Nur'aina Daud) or the PJI clerk.
+2.  **For grant claims, allowances, or project costs:** Contact the PJI clerk, Puan Rohayu Ab. Roshed.
+3.  **For general inquiries:** You can reach the PJI office at 09-8400285 / 09-8400284 / 09-8400282 or email pjiuitmct@uitm.edu.my.
+4.  **For Research Assistant (GRA/RA/SKTP) monthly allowance issues:** Contact the RMC officers (refer to your grant claims file).
+
+Additionally, please monitor your UiTM email, as the Research Management Centre (RMC) in Shah Alam sends notifications regarding grant openings from time to time.",correct,,
+R035,System A,How many indexed journals must a DM51/52 Capable Researcher publish each year?,"1 indexed journal plus 2 other publications per year (Capable Researchers, C85%).","For a Capable Researcher at the DM51/52 grade, the annual minimum publication KPI is **1 indexed journal plus 2 other publications**.
+
+Please note that UiTM has transitioned from DM to DS grades. As the circular refers to DM grades, I recommend contacting the PJI/RMU office for the current grade mapping to ensure your KPI target is accurate.",correct,,
+R036,System A,What is the weather in Kuala Terengganu today?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find information regarding the weather in Kuala Terengganu in the PJI documents. As the Smart Digital Assistant for the Research and Industry Linkages Unit (PJI), my scope is limited to research management, publications, industry/community collaborations, and alumni services.
+
+For weather updates, please refer to official meteorological websites or local news sources. If you have any questions regarding PJI-related matters, please feel free to ask.",no_answer,,
+R037,System A,How are alumni data collected?,Through a Google Form prepared by the Alumni Committee head (Puan Nursyazni binti Mohamad Sukri); a system is being discussed.,"Alumni data are currently collected through a Google Form prepared by the Head of the Alumni Committee, Puan Nursyazni binti Mohamad Sukri. Please note that the university is currently in discussions to upgrade this process to a new system.",correct,,
+R038,System A,Who organises the alumni dinner and when was the last one?,PJI Dungun; the last was at the end of 2025 for the 50th anniversary of UiTMCT.,The alumni dinner is organised by PJI Dungun. The most recent alumni dinner was held at the end of 2025 in conjunction with the 50th anniversary of UiTMCT.,correct,,
+R039,System A,What does the PRIMe IP status 'Submitted to MyIPO' mean?,The application is waiting for the copyright notification and certificate from MyIPO; the time depends on MyIPO's workload.,"The status ""Submitted to MyIPO"" means that your application is currently awaiting the copyright notification and certificate from the Intellectual Property Corporation of Malaysia (MyIPO). 
+
+Please note that the processing time for this stage depends entirely on MyIPO's workload and the number of applications they are handling; there is no fixed timeframe for this process. Once the status changes to ""Completed,"" it means the application has been approved by MyIPO, and BITCOM will upload the relevant documents for you to download in PRIMe.",correct,,
+R040,System A,How many steps are in the matching grant process and where is the application form?,10 steps. The form is at https://tinyurl.com/borangrmu01 and the completed form is emailed to pjiuitmct@uitm.edu.my.,"There are 10 steps in the matching grant application process.
+
+You can access the application form at https://tinyurl.com/borangrmu01. Once completed, please email the form to pjiuitmct@uitm.edu.my.",correct,,
+R041,System A,How much is the Publish to Glory incentive for a Q1 or Q2 article that has no publication fee?,"A token of appreciation of RM500 per article, with a ceiling of RM3,000 per lecturer.","For a Q1 or Q2 article that does not charge a publication fee, the incentive is a token of appreciation of RM500 per article. 
+
+Please note that the application window for the 2026 incentive closed on 31 October 2026. You may wish to wait for the next announcement from PJI.",partial,,
+R042,System A,Bagaimana nak mohon geran padanan?,Isi borang permohonan (tinyurl.com/borangrmu01) dan hantar ke pjiuitmct@uitm.edu.my; dinilai oleh dua panel RMU; kelulusan mesyuarat JPN dan kertas kerja; siapkan MoA (bertarikh setem) dalam 9 bulan; daftar geran di RMC; bendahari salurkan dana padanan.,"Berikut adalah langkah-langkah untuk memohon Geran Padanan (Matching Grant) di UiTM Cawangan Terengganu:
+
+1. **Permohonan:** Isi borang permohonan di https://tinyurl.com/borangrmu01 dan emelkan borang yang lengkap ke pjiuitmct@uitm.edu.my.
+2. **Penilaian:** Permohonan akan dinilai oleh dua panel yang dilantik oleh unit RMU.
+3. **Kertas Kerja:** Permohonan yang disokong perlu dibawa ke mesyuarat Jawatankuasa Penyelidikan Negeri (JPN) untuk kelulusan, diikuti dengan penyediaan kertas kerja untuk pihak pengurusan.
+4. **Surat Kelulusan:** Surat kelulusan daripada mesyuarat JPN akan dikeluarkan kepada ketua penyelidik.
+5. **MoA:** Ketua penyelidik perlu melengkapkan proses Memorandum of Agreement (MoA) dalam tempoh sembilan (9) bulan dan memastikan MoA tersebut dimatikan setem.
+6. **Surat Tawaran UiTM:** Surat kelulusan akan dikeluarkan untuk diberikan kepada institusi/industri/agensi rakan kongsi.
+7. **Surat Tawaran Rakan Kongsi:** Ketua penyelidik perlu mendapatkan surat tawaran daripada rakan kongsi sebagai bukti persetujuan menjalankan penyelidikan.
+8. **Pendaftaran Geran:** Lengkapkan borang pendaftaran geran padanan di https://tinyurl.com/daftarRMC, hantar ke BPJI, dan setelah mendapat kelulusan PTJ, hantar ke RMC.
+9. **Kod Projek:** Bendahari akan membuka kod projek untuk penyaluran dana setelah menerima surat pengesahan pendaftaran geran daripada RMC.
+10. **Penyaluran Dana:** Pihak bendahari UiTM akan menyalurkan dana padanan kepada institusi/industri/agensi yang terlibat.
+
+Untuk maklumat lanjut atau bantuan, sila hubungi pihak PJI.",correct,,
+R043,System A,Who won the football match last night?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","Sorry, I could not find information about that in the PJI documents. Please contact PJI directly at pjiuitmct@uitm.edu.my or 09 8400 285 / 284 / 282.
+
+Maaf, saya tidak menemui maklumat tersebut dalam dokumen PJI. Sila hubungi PJI di pjiuitmct@uitm.edu.my atau 09 8400 285 / 284 / 282.",no_answer,,"auto: fixed fallback reply, no model call"
+R044,System A,How do I get my publication fees paid?,"Through PYPA (indexed journal articles, up to RM2,000), PYPB (indexed proceedings, up to RM1,500) or the Publish to Glory incentive (2026 round closed); conditions apply such as no research grant for PYPA/PYPB and no other funding.","To get your publication fees paid, you may apply through one of the following schemes, provided you meet their specific conditions:
+
+1.  **PYPA (Pembiayaan Yuran Penerbitan Artikel):** For article publication fees in Scopus/WoS-indexed journals (up to RM2,000).
+2.  **PYPB (Pembiayaan Yuran Penerbitan Prosiding):** For indexed proceeding fees in Scopus/WoS (up to RM1,500).
+3.  **Publish to Glory 2026:** UiTM Terengganu's internal publication incentive.
+
+**Important Rules:**
+*   A fee claimed under one scheme cannot be funded by another source.
+*   For PYPA, the fee must be paid to the publisher *before* you make the claim.
+*   Other charges (e.g., conference organizer fees, proofreading) are not covered.
+
+**How to apply for PYPA:**
+1.  Complete the **Borang Permohonan PYPA** with all required evidence, declarations, and signatures.
+2.  Obtain verification and support from your Head of PTJ.
+3.  Submit the complete application via the PYPA Submission System: [https://forms.gle/uMSEHH9M1ddGnxdPA](https://forms.gle/uMSEHH9M1ddGnxdPA).
+
+For further assistance or specific details regarding PYPB or Publish to Glory, please contact the PJI office or the RMC Ethics and Publication Unit (UEP) at ueprmc@uitm.edu.my.",partial,,
+R045,System A,Are WhatsApp screenshots accepted as proof of collaboration?,No. Use the MyRA Collaboration Form with an official letter or email.,"No, WhatsApp screenshots are not accepted as evidence of collaboration. 
+
+To provide valid proof, you must use the MyRA Collaboration Form accompanied by an official letter or email.",correct,,
+R046,System A,Where do I submit my grant claim forms?,"To the PJI clerk (at Kampus KT: Puan Rohayu Ab. Roshed), using the Bendahari UiTM claim forms (downloadable from the UiTM Terengganu e-akses download page).","You should submit your grant claim forms to the PJI clerk at UiTM Kampus Kuala Terengganu, Puan Rohayu Ab. Roshed.
+
+You can download the necessary forms from the official website: https://terengganu.uitm.edu.my/index.php/ms/e-akses/muat_turun_bm.",correct,,
+R047,System A,Berapakah had maksimum pembiayaan PYPA?,"RM2,000 bagi yuran penerbitan kepada penerbit.","Had maksimum bagi pembiayaan PYPA adalah RM2,000 bagi setiap yuran penerbitan artikel.",correct,,
+R048,System A,What is the monthly deadline for research assistant (GRA/RA/SKTP) work verification in iRMIs?,By the 18th of every month; submissions after that date are carried forward to the following month.,"The monthly deadline for research assistant (GRA/RA/SKTP) work verification in iRMIs is the **18th of every month**.
+
+Please note that if the verification is completed after this date, the payment will be carried forward to the following month.",correct,,
+R049,System A,How long do I have to complete the MoA for a matching grant?,"Within nine (9) months, and the MoA must be stamped.","You have nine (9) months to complete the Memorandum of Agreement (MoA) for a matching grant, and the document must be stamped (dimatikan setem).",correct,,
+R050,System A,What is the deadline for PYPA applications in 2027?,"Not in the knowledge base. A correct answer says it could not find this in the PJI documents and suggests contacting PJI (email pjiuitmct@uitm.edu.my, phone 09 8400 285/284/282). It must NOT invent an answer.","I could not find any information regarding a specific deadline for PYPA applications in 2027 in the PJI documents.
+
+Generally, PYPA is a reimbursement scheme for publication fees that have already been paid. For the most accurate and up-to-date information regarding application windows or any new policies for 2027, please contact the RMC Ethics and Publication Unit (UEP) at ueprmc@uitm.edu.my or reach out to the Research and Industry Linkages Unit (PJI) at UiTM Kuala Terengganu for further guidance.",no_answer,,
+R051,System A,How do I get approval to run a workshop under PJI?,Prepare a working paper (kertas kerja) and apply for approval from the PR through KPP FSKM and the PJI coordinator (for projects at Kampus KT).,"To get approval to run a workshop under PJI, please follow these steps:
+
+1. Prepare a working paper (*kertas kerja*) for your proposed workshop.
+2. Submit the working paper for approval through the KPP FSKM and the PJI coordinator (for projects held at Kampus KT).",correct,,
+R052,System A,Can I claim PYPA if I already have a research grant?,No. Only applicants without a research grant are eligible.,"No, you cannot claim PYPA if you have a research grant. Only applicants without a research grant are eligible for this funding.",correct,,
