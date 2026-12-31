@@ -4,7 +4,7 @@ The tables are created by importing schema.sql in phpMyAdmin. Connection setting
 DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_NAME.
 """
 from __future__ import annotations
-
+import streamlit as st
 import json
 import os
 from contextlib import contextmanager
@@ -20,13 +20,28 @@ BASE_DIR = Path(__file__).resolve().parent
 load_dotenv(BASE_DIR / ".env")
 
 
+# def _config() -> dict:
+#     return dict(
+#         host=os.getenv("DB_HOST", "127.0.0.1"),
+#         port=int(os.getenv("DB_PORT", "3306")),
+#         user=os.getenv("DB_USER", "root"),
+#         password=os.getenv("DB_PASSWORD", ""),
+#         database=os.getenv("DB_NAME", "pji_chatbot"),
+#         charset="utf8mb4",
+#         cursorclass=DictCursor,
+#     )
 def _config() -> dict:
+    try:
+        db_secrets = st.secrets["database"]
+    except Exception:
+        db_secrets = {}
+
     return dict(
-        host=os.getenv("DB_HOST", "127.0.0.1"),
-        port=int(os.getenv("DB_PORT", "3306")),
-        user=os.getenv("DB_USER", "root"),
-        password=os.getenv("DB_PASSWORD", ""),
-        database=os.getenv("DB_NAME", "pji_chatbot"),
+        host=db_secrets.get("host", os.getenv("DB_HOST", "127.0.0.1")),
+        port=int(db_secrets.get("port", os.getenv("DB_PORT", "3306"))),
+        user=db_secrets.get("user", os.getenv("DB_USER", "root")),
+        password=db_secrets.get("password", os.getenv("DB_PASSWORD", "")),
+        database=db_secrets.get("database", os.getenv("DB_NAME", "pji_chatbot")),
         charset="utf8mb4",
         cursorclass=DictCursor,
     )
