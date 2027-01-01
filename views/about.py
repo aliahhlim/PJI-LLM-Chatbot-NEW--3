@@ -13,6 +13,14 @@ UiTM Kuala Terengganu. It gives staff, students, alumni and industry partners qu
 - **Alumni**: services, programmes and networking
 """
 )
+with st.container(border=True):
+    st.markdown("**MISSION AND VISION**")
+    st.write("Mission")
+    st.write("<b>Enhancing the competence, knowledge, and expertise of the Bumiputera community—" \
+    "through research and writing, entrepreneurship, community and international networking, and " \
+    "innovation—grounded in noble values ​​and professional ethics, in a planned and comprehensive manner.</b>")
+    st.write("Vision")
+    st.write("<b>To serve as a hub for enhancing the professionalism of staff, students, and alumni through the transformation of their personal identity—grounded in scholarship, entrepreneurship, community engagement, and innovation—in alignment with the university’s goal of producing individuals who are excellent, illustrious, and distinguished.</b>")
 
 with st.container(border=True):
     st.markdown("**How it works**")
