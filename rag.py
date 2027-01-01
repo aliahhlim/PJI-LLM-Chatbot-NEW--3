@@ -136,9 +136,14 @@ def get_index():
     return collection
 
 
+# def rebuild_index() -> None:
+#     """Call after adding/editing knowledge base files."""
+#     shutil.rmtree(CHROMA_DIR, ignore_errors=True)
+#     services.load_knowledge_base.clear()
+#     get_index.clear()
 def rebuild_index() -> None:
     """Call after adding/editing knowledge base files."""
-    shutil.rmtree(CHROMA_DIR, ignore_errors=True)
+    (CHROMA_DIR / "kb_hash.txt").unlink(missing_ok=True)   # forces get_index() to re-embed
     services.load_knowledge_base.clear()
     get_index.clear()
 
